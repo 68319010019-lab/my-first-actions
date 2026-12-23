@@ -11,5 +11,8 @@ jobs:
     runs-on: ubuntu-latest  
 
     steps:
+      - name: Checko repository
+        uses: actions/checkout@v4
+        
       - name: Say Hello
         run: echo "Hello, Github Actions!"
